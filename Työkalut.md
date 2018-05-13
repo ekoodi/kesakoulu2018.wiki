@@ -2,11 +2,8 @@ Tälle sivulle on koottu linkkejä EKOODI-kesäkoulussa käytettäviin työkalui
 
 ## Tiimityöskentely
 
-### FlowDock
-
 * FlowDock https://www.flowdock.com
-Kutsu FlowDockiin:
-https://www.flowdock.com/invitations/4af4c3e626b691a97f2fc6de3e1a577c09b9a212
+* Kutsu FlowDockiin https://www.flowdock.com/invitations/4af4c3e626b691a97f2fc6de3e1a577c09b9a212
 
 ## Kehitysympäristö
 
