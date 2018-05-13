@@ -1,0 +1,1 @@
+# Tervetuloa EKOODI-kesäkoulun wikiin!
